@@ -10,32 +10,21 @@ Fix **dns probe finished nxdomain** on Windows 10/11. This page includes a **dir
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **DNS Probe NXDOMAIN Fix** for Windows.
-
-<p align="center">
-  <a href="https://dnsfix.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-DNS%20Probe%20NXDOMAIN%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download DNS Probe NXDOMAIN Fix">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **DNS Probe Finished NXDOMAIN Fix** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[dnsfix.kolmods.com](https://dnsfix.kolmods.com/)** |
-| **Full URL** | `https://dnsfix.kolmods.com/` |
+| **Direct link** | **[Download](https://xrdwklkyicm.praldexon.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — dnsfix.kolmods.com](https://dnsfix.kolmods.com/)** (link above)
+1. Open **[Download](https://xrdwklkyicm.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://dnsfix.kolmods.com/"><strong>⬇ Download DNS Probe NXDOMAIN Fix now</strong></a></p>
-
----
 
 ## About
 
